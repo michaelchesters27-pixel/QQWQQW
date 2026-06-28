@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /scanner.html
+Disallow: /login.html
+Disallow: /create-account.html
+Disallow: /partners
+Disallow: /partners.html
+Disallow: /.netlify/

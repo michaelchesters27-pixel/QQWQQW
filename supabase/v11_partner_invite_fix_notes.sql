@@ -1,0 +1,10 @@
+-- v11 notes only: no required schema changes if v9/v10 schema is already installed.
+-- Required columns already exist:
+-- btc_paid_partners.parent_partner_id
+-- btc_paid_partners.partner_role
+-- btc_paid_partners.commission_rate
+--
+-- v11 logic:
+-- Public Request Access = pending lead partner enquiry at 30%.
+-- Approved lead partner invite link = approved sales_partner at 25%, parent_partner_id filled.
+-- Sales partners cannot recruit further partners.
